@@ -29,5 +29,5 @@ architecture.png - Model architecture
 demo_video_link.txt - Video demo link  
 
 ## Author
-
-Jasvanth
+This is college project which was done along with group.
+Jasvanth,K.Chakradhar
