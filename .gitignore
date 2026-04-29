@@ -1,0 +1,31 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# model/cache/temp
+.cache/
+hf_cache/
+tmp/
+
+# outputs
+*.mp4
+*.gif
+*.png
+*.jpg
+*.jpeg
+
+# environment/config
+.env
+
+# large model files
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
